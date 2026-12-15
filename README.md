@@ -1,6 +1,6 @@
 # Less Than Epoch-Making
 
-This inactive scholarly package develops an exact grammar for computation
+This public scholarly repository develops an exact grammar for computation
 through three connected areas:
 
 1. the halting problem, computability boundaries, and partial verification;
