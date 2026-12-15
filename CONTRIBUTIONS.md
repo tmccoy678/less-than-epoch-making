@@ -1,0 +1,36 @@
+# Contributions and provenance
+
+## Taylor Westfall-McCoy
+
+- originated and directed the exact computational grammar;
+- specified the separation among undecidability, NP-completeness, semantic
+  instance verdicts, analyzer outcomes, fixed points, and residual states;
+- required mathematical status language to follow evidence types rather than
+  evaluative metaphor;
+- selected the Pilot ACE title, Apache License 2.0, and public release; and
+- performed the final editorial and publication review with Blu.
+
+## Literature-review child
+
+A bounded literature-review agent produced the reviewed scholarly packet from
+which the three public-facing reviews, APA-style references, claim–source maps,
+and local-consistency theorem matrix were derived. Its source collection and
+claim boundaries supplied the repository's scholarly foundation.
+
+## Blu
+
+- integrated the three reviewed areas into one exact grammar;
+- separated public scholarship from private experiments and unpublished formal
+  work without abridging the scholarly reviews;
+- connected the public checked binary path-revision theorem as a formal
+  supplement rather than a literature source;
+- verified the Pilot ACE title provenance and speaker attribution;
+- audited claims, source identities, repository boundaries, and publication
+  structure; and
+- prepared and checked the public repository with Taylor.
+
+## Method boundary
+
+The repository preserves visible authored deliverables and checked artifacts.
+It does not publish hidden reasoning, private working dialogue, machine-local
+paths, or unpublished proof bodies.
