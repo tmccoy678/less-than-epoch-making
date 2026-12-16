@@ -7,6 +7,9 @@
   instance verdicts, analyzer outcomes, fixed points, and residual states;
 - required mathematical status language to follow evidence types rather than
   evaluative metaphor;
+- identified the need to separate formal derivation, semantic interpretation,
+  structural methodology, and metaphysical language in machine-checked
+  mathematical reporting;
 - selected the Pilot ACE title, Apache License 2.0, and public release; and
 - performed the final editorial and publication review with Blu.
 
@@ -27,6 +30,8 @@ claim boundaries supplied the repository's scholarly foundation.
 - verified the Pilot ACE title provenance and speaker attribution;
 - audited claims, source identities, repository boundaries, and publication
   structure; and
+- authored the formal-consequence and structural-interpretation companion with
+  its references, claim map, theorem matrix, and typed supplement; and
 - prepared and checked the public repository with Taylor.
 
 ## Method boundary
