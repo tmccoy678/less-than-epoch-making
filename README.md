@@ -1,14 +1,16 @@
 # Less Than Epoch-Making
 
 This public scholarly repository develops an exact grammar for computation
-through four connected areas:
+through five connected areas:
 
 1. the halting problem, computability boundaries, and partial verification;
 2. canonical NP-complete problems, SAT/UNSAT, witnesses, and reductions; and
 3. local consistency, natural joins, binary projections, and structural
    tractability; and
 4. formal derivation, semantic consequence, structural interpretation, and the
-   evidence boundary of machine-checked mathematics.
+   evidence boundary of machine-checked mathematics; and
+5. Tinbergen's four questions, the 1973 ethology Nobel body, and the evidence
+   types of behavioral explanation.
 
 Its organizing rule is simple:
 
@@ -31,6 +33,7 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
 - [`reviews/NP-COMPLETE-PROBLEMS.md`](reviews/NP-COMPLETE-PROBLEMS.md)
 - [`reviews/LOCAL-CONSISTENCY.md`](reviews/LOCAL-CONSISTENCY.md)
 - [`reviews/FORMAL-CONSEQUENCE-AND-STRUCTURE.md`](reviews/FORMAL-CONSEQUENCE-AND-STRUCTURE.md)
+- [`reviews/FOUR-QUESTIONS-OF-BEHAVIOR.md`](reviews/FOUR-QUESTIONS-OF-BEHAVIOR.md)
 - [`references/`](references/) — APA-style scholarly reference lists
 - [`claim-maps/`](claim-maps/) — claim-to-source boundaries and terminology
 - [`formal/FORMAL-CONSEQUENCE-LAYERS.md`](formal/FORMAL-CONSEQUENCE-LAYERS.md)
@@ -38,6 +41,8 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
   interpretation
 - [`formal/BINARY-PATH-CONSISTENCY-SUPPLEMENT.md`](formal/BINARY-PATH-CONSISTENCY-SUPPLEMENT.md)
   — a public checked theorem adjacent to the literature
+- [`evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md`](evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md)
+  — provenance and publication boundary for Taylor's authored teaching map
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — authorship and packet provenance
 - [`AUDIT.md`](AUDIT.md) — publication-boundary and integrity checks
 

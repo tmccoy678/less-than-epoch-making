@@ -10,6 +10,8 @@
 - identified the need to separate formal derivation, semantic interpretation,
   structural methodology, and metaphysical language in machine-checked
   mathematical reporting;
+- supplied the handwritten black-book map and directed the separation among
+  mechanism, ontogeny, function, phylogeny, ontology, and normative inference;
 - selected the Pilot ACE title, Apache License 2.0, and public release; and
 - performed the final editorial and publication review with Blu.
 
@@ -29,9 +31,11 @@ claim boundaries supplied the repository's scholarly foundation.
   supplement rather than a literature source;
 - verified the Pilot ACE title provenance and speaker attribution;
 - audited claims, source identities, repository boundaries, and publication
-  structure; and
+  structure;
 - authored the formal-consequence and structural-interpretation companion with
-  its references, claim map, theorem matrix, and typed supplement; and
+  its references, claim map, theorem matrix, and typed supplement;
+- authored the four-questions companion with its scholarly references, claim
+  map, evidence matrix, and black-book provenance record; and
 - prepared and checked the public repository with Taylor.
 
 ## Method boundary
