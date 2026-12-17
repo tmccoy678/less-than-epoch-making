@@ -1,6 +1,6 @@
 # Publication audit
 
-Release audit: 2026-12-17 (local pre-publication update)
+Release audit: 2026-12-17
 
 ## Scope
 

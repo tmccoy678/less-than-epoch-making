@@ -3,6 +3,7 @@ message: "If you use this scholarly package, please cite it using the metadata b
 title: "Less Than Epoch-Making"
 type: generic
 version: 1.2.0
+date-released: 2026-12-17
 authors:
   - family-names: Westfall-McCoy
     given-names: Taylor
