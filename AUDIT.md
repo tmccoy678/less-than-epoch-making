@@ -8,7 +8,8 @@ The reviewed scholarly body contains five reviews, five reference lists, five
 claim–source maps, three theorem/evidence matrices, one checked formal
 supplement, one mathematical specification, one authored teaching artifact
 with a provenance record, one exact-controller case study with a standalone
-replay, title provenance, contributor provenance, and the root README.
+replay, one complete byte-bound public controller body, title provenance,
+contributor provenance, and the root README.
 
 ## Checks
 
@@ -33,6 +34,8 @@ replay, title provenance, contributor provenance, and the root README.
 | Totilas result boundary | Twelve-body result is publicly replayable; `118/118` and `257/257` are labelled broader local integration receipts; universal polynomial resolution remains separate |
 | Totilas cost boundary | Literal-input Cardinal/parity recognition, symbolic mixed-factor charge, and polynomial admission envelopes stated separately from universal non-`OPEN` |
 | Redundant-walk boundary | completed exact scalars travel in candidate receipts; the comparator is validation only |
+| Valegro source identity | 14/14 engine files byte-identical to Totilas authority at extraction; source hashes recorded in `SOURCE-MAP.sha256` |
+| Valegro controller test | 1,080 bounded arbitrary-CNF bodies exact, 12/12 frozen Helix bodies exact, deterministic JSON interface, malformed input exit 2 |
 | Scholarly URL pass | 109 distinct source targets checked; no `000`, `404`, or `410` response; access-controlled publisher responses remain cited but are not represented as mechanically opened |
 
 ## Publication boundary
@@ -43,6 +46,11 @@ metadata. The checked formal theorem is linked by public source identity and
 kept separate from the scholarly literature.  The Totilas packet contains one
 sanitized standalone replay and its public receipt, not the private laboratory
 tree or pre-Helix archive.
+
+Valegro publishes the complete controller import body as a reviewed source
+snapshot.  It excludes private cohort generators, conversation records, and
+the private active laboratory; its source map binds every engine file to the
+authoritative Totilas body at extraction.
 
 Taylor reviewed the direction and authorized publication after one complete
 body audit and one clean pre-push audit. The release commit must contain only

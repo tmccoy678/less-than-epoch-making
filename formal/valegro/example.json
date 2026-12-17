@@ -1,0 +1,7 @@
+{
+  "variables": 3,
+  "clauses": [
+    [[0, true], [1, false]],
+    [[2, true]]
+  ]
+}

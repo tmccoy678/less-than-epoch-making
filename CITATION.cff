@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this scholarly package, please cite it using the metadata below."
 title: "Less Than Epoch-Making"
 type: generic
-version: 1.2.0
+version: 1.3.0
 date-released: 2026-12-17
 authors:
   - family-names: Westfall-McCoy
@@ -28,3 +28,4 @@ keywords:
   - exact model counting
   - multi-frame computation
   - reproducible algorithms
+  - exact controllers

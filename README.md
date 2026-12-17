@@ -49,6 +49,9 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
 - [`formal/TOTILAS-EXACT-GAIT-CASE.md`](formal/TOTILAS-EXACT-GAIT-CASE.md)
   — an exact multi-frame controller, bounded Cadence Helix-tree movement, and
   standalone twelve-body replay with an independent count comparator
+- [`formal/VALEGRO-PUBLIC-CONTROLLER.md`](formal/VALEGRO-PUBLIC-CONTROLLER.md)
+  — Totilas's complete public controller snapshot, JSON interface, source-hash
+  map, and end-to-end self-test across every admitted organ
 - [`evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md`](evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md)
   — provenance and publication boundary for Taylor's authored teaching map
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — authorship and packet provenance

@@ -42,6 +42,8 @@ claim boundaries supplied the repository's scholarly foundation.
 - implemented the bounded Cadence Helix-tree movement, integrated its exact
   scalar receipt into Totilas, and prepared the standalone public replay with
   an independent whole-cube comparator; and
+- extracted Valegro as Totilas's byte-bound public controller body, added the
+  JSON interface and source map, and checked the complete public gait; and
 - prepared and checked the public repository with Taylor.
 
 ## Method boundary
