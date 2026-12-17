@@ -41,6 +41,9 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
   interpretation
 - [`formal/BINARY-PATH-CONSISTENCY-SUPPLEMENT.md`](formal/BINARY-PATH-CONSISTENCY-SUPPLEMENT.md)
   — a public checked theorem adjacent to the literature
+- [`formal/HELIX-EXACT-GRAMMAR-CASE.md`](formal/HELIX-EXACT-GRAMMAR-CASE.md)
+  — a checked finite recognizer, exhaustive finite-field adapter obstructions,
+  and the remaining characteristic-zero representation boundary
 - [`evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md`](evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md)
   — provenance and publication boundary for Taylor's authored teaching map
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — authorship and packet provenance
