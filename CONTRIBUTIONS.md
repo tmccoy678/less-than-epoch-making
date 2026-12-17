@@ -13,6 +13,9 @@
 - supplied the handwritten black-book map and directed the separation among
   mechanism, ontogeny, function, phylogeny, ontology, and normative inference;
 - selected the Pilot ACE title, Apache License 2.0, and public release; and
+- identified the missing source-variable quotient / three-state clause-tree
+  movement and required its integration into Totilas without a redundant
+  second solver walk; and
 - performed the final editorial and publication review with Blu.
 
 ## Literature-review child
@@ -36,6 +39,9 @@ claim boundaries supplied the repository's scholarly foundation.
   its references, claim map, theorem matrix, and typed supplement;
 - authored the four-questions companion with its scholarly references, claim
   map, evidence matrix, and black-book provenance record; and
+- implemented the bounded Cadence Helix-tree movement, integrated its exact
+  scalar receipt into Totilas, and prepared the standalone public replay with
+  an independent whole-cube comparator; and
 - prepared and checked the public repository with Taylor.
 
 ## Method boundary

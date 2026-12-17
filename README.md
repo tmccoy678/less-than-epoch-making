@@ -1,7 +1,7 @@
 # Less Than Epoch-Making
 
 This public scholarly repository develops an exact grammar for computation
-through five connected areas:
+through six connected areas:
 
 1. the halting problem, computability boundaries, and partial verification;
 2. canonical NP-complete problems, SAT/UNSAT, witnesses, and reductions; and
@@ -10,7 +10,9 @@ through five connected areas:
 4. formal derivation, semantic consequence, structural interpretation, and the
    evidence boundary of machine-checked mathematics; and
 5. Tinbergen's four questions, the 1973 ethology Nobel body, and the evidence
-   types of behavioral explanation.
+   types of behavioral explanation; and
+6. exact multi-frame computation, honest `OPEN`, and Totilas's no-redundant-
+   walk controller grammar.
 
 Its organizing rule is simple:
 
@@ -44,6 +46,9 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
 - [`formal/HELIX-EXACT-GRAMMAR-CASE.md`](formal/HELIX-EXACT-GRAMMAR-CASE.md)
   — a checked finite recognizer, exhaustive finite-field adapter obstructions,
   and the remaining characteristic-zero representation boundary
+- [`formal/TOTILAS-EXACT-GAIT-CASE.md`](formal/TOTILAS-EXACT-GAIT-CASE.md)
+  — an exact multi-frame controller, bounded Cadence Helix-tree movement, and
+  standalone twelve-body replay with an independent count comparator
 - [`evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md`](evidence/BLACK-BOOK-TINBERGEN-PROVENANCE.md)
   — provenance and publication boundary for Taylor's authored teaching map
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — authorship and packet provenance
