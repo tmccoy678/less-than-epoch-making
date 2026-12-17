@@ -39,9 +39,9 @@ separate reduction-preservation theorem.
 
 ## Public source
 
-- [Lean theorem and reproducibility packet](https://github.com/tmccoy678/pequalnp-proofs/tree/fcdf495eef/lean/PEqualNP/InterfaceAudit/Experiments)
-- [Exact theorem record](https://github.com/tmccoy678/pequalnp-proofs/blob/fcdf495eef/notes/HELIX-FINITE-RECOGNIZER-2026-12-16.md)
-- [Projective obstruction verifier](https://github.com/tmccoy678/pequalnp-proofs/blob/fcdf495eef/tools/verify-helix-projective.py)
+- [Lean theorem and reproducibility packet](https://github.com/tmccoy678/pequalnp-proofs/tree/d434006ee1/lean/PEqualNP/InterfaceAudit/Experiments)
+- [Exact theorem record](https://github.com/tmccoy678/pequalnp-proofs/blob/d434006ee1/notes/HELIX-FINITE-RECOGNIZER-2026-12-16.md)
+- [Projective obstruction verifier](https://github.com/tmccoy678/pequalnp-proofs/blob/d434006ee1/tools/verify-helix-projective.py)
 
 Helix demonstrates why a proved finite relation, a failed representation, and
 an open characteristic-zero question must keep different result words.
