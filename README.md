@@ -57,6 +57,15 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
 - [`CONTRIBUTIONS.md`](CONTRIBUTIONS.md) — authorship and packet provenance
 - [`AUDIT.md`](AUDIT.md) — publication-boundary and integrity checks
 
+## New checked application
+
+[`Roman Abacus`](https://github.com/tmccoy678/roman-abacus) develops the same
+exact-grammar discipline on the dodecahedral form. MATLAB generates an
+antipodal `6/10/15` incidence carrier and six-axis symmetric-tensor frame;
+three Lean bodies prove the incidence decoder, universal tensor inverse, and
+their exact composition. The repository keeps that mathematical affordance
+separate from its falsifiable archaeological hypothesis.
+
 ## Evidence policy
 
 Reviewed scholarship, derived synthesis, mathematical specifications, and
