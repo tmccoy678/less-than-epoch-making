@@ -66,6 +66,11 @@ three Lean bodies prove the incidence decoder, universal tensor inverse, and
 their exact composition. The repository keeps that mathematical affordance
 separate from its falsifiable archaeological hypothesis.
 
+[`Concordia`](https://github.com/tmccoy678/concordia) is a checked arithmetic
+companion: constructive CRT, finite integer Hensel lifting, finite-field
+cyclicity, Euler's criterion, and quadratic reciprocity are assembled as one
+typed Lean theorem with independently reusable organs.
+
 ## Evidence policy
 
 Reviewed scholarship, derived synthesis, mathematical specifications, and
