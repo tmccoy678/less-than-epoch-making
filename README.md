@@ -59,12 +59,20 @@ The title's exact Pilot ACE provenance and speaker attribution are recorded in
 
 ## New checked application
 
-[`Roman Abacus`](https://github.com/tmccoy678/roman-abacus) develops the same
+[`Roman Abacus`](https://github.com/tmccoy678/roman-abacus-lab) develops the same
 exact-grammar discipline on the dodecahedral form. MATLAB generates an
 antipodal `6/10/15` incidence carrier and six-axis symmetric-tensor frame;
 three Lean bodies prove the incidence decoder, universal tensor inverse, and
 their exact composition. The repository keeps that mathematical affordance
 separate from its falsifiable archaeological hypothesis.
+
+Its
+[`Open Epona`](https://github.com/tmccoy678/roman-abacus-lab/tree/main/experiments/immersed-linear-flow/moose-epona)
+body independently reconstructs the first Roman-body Stokes field in MOOSE.
+The complete pressure–velocity field converged to residual
+`3.930838e-11`; its geometry, solver input, receipt and hashes are public. The
+twelve aperture readers and remaining four basis loads retain their own named
+proof and numerical obligations.
 
 [`Concordia`](https://github.com/tmccoy678/concordia) is a checked arithmetic
 companion: constructive CRT, finite integer Hensel lifting, finite-field
